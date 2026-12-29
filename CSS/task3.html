@@ -1,0 +1,30 @@
+<!-- grouping(,) , descendant(space) , child (>) , attribute ([]) selectors!-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2,p{
+            color: blue;
+        }
+        .container p{
+            color: red;
+        }
+        .container>p{
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <h2>Student Details</h2>
+    <p>Student Name</p>
+
+    <section>
+        <p>Student Department</p>
+    </section>
+</div>
+</body>
+</html>

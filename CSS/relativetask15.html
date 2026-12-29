@@ -1,0 +1,35 @@
+<style>
+    .r{
+        background-color: red;
+        color: white;
+        height:100px;
+        width: 100px;
+        /* default positioning is called static */
+    }
+    .b{
+        background-color:black;
+        color: white;
+        height:100px;
+        width: 100px;
+        position: relative;
+        top:50px;
+        left: 50px;
+        z-index: 1;
+    }
+    .y{
+        background-color:yellow;
+        color: white;
+        height:100px;
+        width: 100px;
+        position:relative;
+        z-index: 2;
+        /* z-index represent priority of which element on top  */
+    }
+</style>
+<body>
+    <div>
+        <h1 class="r">R</h1>
+        <h1 class="b">B</h1>
+        <h1 class="y">Y</h1>
+    </div>
+</body>

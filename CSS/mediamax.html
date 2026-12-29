@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* max-width: width order ig to small pixel from 1000 to 600 */
+div{
+    background-color: black;
+    height: 100px;
+}
+@media screen and (max-width:1000px) { 
+    /* 0-1000px=yellow */
+    div{
+        background-color: yellow;
+    }
+}
+@media screen and (max-width:900px) {
+    /* 0-900px=blue */
+    div{
+        background-color: blue;
+    }
+}
+@media screen and (max-width:600px) {
+    /* 0-600px=red */
+    div{
+        background-color: red;
+    }
+    
+}
+
+
+</style>
+
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>
